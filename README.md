@@ -39,7 +39,7 @@ Current versions:
 | Piler | 1.4.9 |
 | Base image | Ubuntu 26.04 (resolute), PHP 8.5 |
 | MariaDB | 12.3.4 (LTS) |
-| Manticore Search | 29.9.0 |
+| Manticore Search | 32.1.3 |
 | Memcached | 1.6 |
 | nginx-proxy / acme-companion (Let's Encrypt) | 1.11 / 2.8 |
 

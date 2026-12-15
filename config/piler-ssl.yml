@@ -62,7 +62,7 @@ services:
       - ./piler.cnf:/etc/mysql/conf.d/piler.cnf:ro
 
   manticore:
-    image: manticoresearch/manticore:29.9.0
+    image: manticoresearch/manticore:32.1.3
     container_name: manticore_piler
     networks:
       - pilernet
